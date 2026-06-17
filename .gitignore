@@ -1,0 +1,19 @@
+.vs
+.Debug
+.vcxproj.user
+*.vcxproj
+# User-specific files and local settings
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs and directories
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio 2015/2017/2019/2022 cache and work settings
+.vs/
+
+# Crash dumps
+*.dmp
